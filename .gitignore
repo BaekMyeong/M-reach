@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Project IDX Specific
+.idx/
+
+# Firebase logs
+firebase-debug.log*
+.firebase/
