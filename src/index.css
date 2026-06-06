@@ -31,10 +31,11 @@ body {
     p { font-size: 1.4rem !important; }
   
     /* 4. 입력창 및 버튼 */
-    textarea {
-      height: 120px !important;
-      font-size: 1.4rem !important;
-      padding: 15px !important;
+    textarea::placeholder {
+      color: rgba(244, 224, 185, 0.4); /* 연한 골드 베이지 톤 */
+      font-size: 1.2rem;
+      font-style: italic;
+      line-height: 1.5;
     }
     
     button {
